@@ -7,14 +7,9 @@ This page is meant to be a reference in terms of each of our algorithm.
    * - Header 1
      - Header 2
      - Header 3
-   * - https://github.com/user-attachments/assets/029b35a2-6231-4f8e-99ba-8ad332abbc55
+   * - .. image:: https://github.com/user-attachments/assets/029b35a2-6231-4f8e-99ba-8ad332abbc55
      - Row 1 Col 2
      - Row 1 Col 3
    * - Row 2 Col 1
      - Row 2 Col 2
      - Row 2 Col 3
-
-
-
-
-https://github.com/user-attachments/assets/029b35a2-6231-4f8e-99ba-8ad332abbc55
