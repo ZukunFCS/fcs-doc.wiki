@@ -1,0 +1,24 @@
+Purpose
+========
+This page showcases challenging scenarios where adding profiles improves the performance. 
+
+
+Scenario Detail
+========
+We added 50 profiles from a base video as a baseline.
+
+
+.. list-table:: Gallery
+   :header-rows: 1
+
+   * - Source Video
+     - Baseline (50 Profiles)
+     - Baseline (50 Profiles)
+     - Baseline (50 Profiles)
+     - Baseline (50 Profiles)
+   * - Row 1, column 1
+     - Baseline (50 Profiles)
+     - Baseline (50 Profiles)
+     - Baseline (50 Profiles)
+   * - Row 2, column 1
+     - Baseline (50 Profiles)
